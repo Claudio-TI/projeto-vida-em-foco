@@ -24,4 +24,4 @@ Siga os passos abaixo no terminal de comandos do seu sistema operacional para ro
 
 1. **Clonar o repositório:**
    ```bash
-   git clone [https://github.com/claudiosantosazevedo/projeto-vida-em-foco.git](https://github.com/claudiosantosazevedo/projeto-vida-em-foco.git)
+   git clone [https://github.com/Claudio-TI/projeto-vida-em-foco.git](https://github.com/Claudio-TI/projeto-vida-em-foco.git)
